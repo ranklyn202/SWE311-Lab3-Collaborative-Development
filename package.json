@@ -1,0 +1,13 @@
+{
+  "name": "swe311-lab3-collaborative-development",
+  "version": "1.0.0",
+  "description": "SWE311 collaborative development and CI workflow",
+  "main": "src/validation.js",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}
